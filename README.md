@@ -38,7 +38,7 @@ Plain static HTML with inline CSS, published as-is by GitHub Pages.
 .
 ├── index.html    Support page (the site root)
 ├── privacy.html  Privacy policy
-├── icon.png      App icon (192x192), used as favicon and page header image
+├── icon.png      App icon (192x192), favicon and header image of the support page
 ├── README.md     This file
 └── .gitignore
 ```
@@ -146,7 +146,7 @@ API calls above report the current status (`built` when healthy) and any build e
 
 | Repository | How it differs |
 |---|---|
-| [open-trail-planner](https://github.com/quantix-software-solutions/open-trail-planner) | The app itself (Capacitor, offline OpenStreetMap data, Garmin GPX export) plus the store listing text and screenshots in `store/`. It holds the master copy of `privacy.html`. This repository only hosts the public support and privacy pages linked from the store listings. |
+| [open-trail-planner](https://github.com/quantix-software-solutions/open-trail-planner) (private, so the link only works for organisation members) | The app itself (Capacitor, offline OpenStreetMap data, Garmin GPX export) plus the store listing text and screenshots in `store/`. It holds the master copy of `privacy.html`. This repository only hosts the public support and privacy pages linked from the store listings. |
 
 ## License
 
