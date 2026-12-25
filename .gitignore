@@ -1,0 +1,15 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local preview / Jekyll output
+_site/
+.jekyll-cache/
+
+# Secrets (never commit)
+.env
+.env.*
